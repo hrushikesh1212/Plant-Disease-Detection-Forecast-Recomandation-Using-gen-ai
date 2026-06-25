@@ -1,0 +1,6 @@
+tomato|early_blight
+tomato|late_blight
+potato|early_blight
+potato|late_blight
+rice|blast
+rice|sheath_blight

@@ -1,0 +1,68 @@
+[DEVICE] cuda
+[COUNTS]
+  tomato|early_blight: 4880 images
+  tomato|late_blight: 5087 images
+  potato|early_blight: 4880 images
+  potato|late_blight: 5087 images
+  rice|blast: 634 images
+  rice|sheath_blight: 632 images
+[DATA] train=16961  val=4239  classes=6
+[WARMUP 1/5] train_loss=1.2044 acc=0.444 | val_loss=1.0450 acc=0.484
+[WARMUP 2/5] train_loss=1.0526 acc=0.480 | val_loss=0.9946 acc=0.484
+[WARMUP 3/5] train_loss=1.0167 acc=0.494 | val_loss=0.9779 acc=0.494
+[WARMUP 4/5] train_loss=1.0007 acc=0.500 | val_loss=0.9681 acc=0.474
+[WARMUP 5/5] train_loss=0.9942 acc=0.498 | val_loss=0.9655 acc=0.470
+[EPOCH 1/80] train_loss=0.9210 acc=0.504 | val_loss=0.8511 acc=0.524
+[EPOCH 2/80] train_loss=0.8685 acc=0.516 | val_loss=0.8571 acc=0.522
+[EPOCH 3/80] train_loss=0.8641 acc=0.520 | val_loss=0.8453 acc=0.525
+[EPOCH 4/80] train_loss=0.8580 acc=0.521 | val_loss=0.8421 acc=0.522
+[EPOCH 5/80] train_loss=0.8549 acc=0.522 | val_loss=0.8364 acc=0.529
+[EPOCH 6/80] train_loss=0.8524 acc=0.524 | val_loss=0.8404 acc=0.519
+[EPOCH 7/80] train_loss=0.8511 acc=0.523 | val_loss=0.8350 acc=0.529
+[EPOCH 8/80] train_loss=0.8544 acc=0.523 | val_loss=0.8354 acc=0.529
+[EPOCH 9/80] train_loss=0.8509 acc=0.524 | val_loss=0.8312 acc=0.525
+[EPOCH 10/80] train_loss=0.8522 acc=0.524 | val_loss=0.8332 acc=0.524
+[EPOCH 11/80] train_loss=0.8543 acc=0.520 | val_loss=0.8322 acc=0.529
+[EPOCH 12/80] train_loss=0.8474 acc=0.523 | val_loss=0.8343 acc=0.528
+[EPOCH 13/80] train_loss=0.8443 acc=0.527 | val_loss=0.8372 acc=0.527
+[EPOCH 14/80] train_loss=0.8454 acc=0.518 | val_loss=0.8281 acc=0.526
+[EPOCH 15/80] train_loss=0.8427 acc=0.519 | val_loss=0.8333 acc=0.527
+[EPOCH 16/80] train_loss=0.8436 acc=0.526 | val_loss=0.8365 acc=0.526
+[EPOCH 17/80] train_loss=0.8462 acc=0.524 | val_loss=0.8275 acc=0.529
+[EPOCH 18/80] train_loss=0.8411 acc=0.533 | val_loss=0.8314 acc=0.519
+[EPOCH 19/80] train_loss=0.8415 acc=0.525 | val_loss=0.8386 acc=0.528
+[EPOCH 20/80] train_loss=0.8420 acc=0.523 | val_loss=0.8275 acc=0.525
+[EPOCH 21/80] train_loss=0.8442 acc=0.526 | val_loss=0.8438 acc=0.523
+[EPOCH 22/80] train_loss=0.8391 acc=0.529 | val_loss=0.8302 acc=0.524
+[EPOCH 23/80] train_loss=0.8410 acc=0.523 | val_loss=0.8280 acc=0.530
+[EPOCH 24/80] train_loss=0.8378 acc=0.526 | val_loss=0.8305 acc=0.528
+[EPOCH 25/80] train_loss=0.8368 acc=0.525 | val_loss=0.8278 acc=0.529
+[EPOCH 26/80] train_loss=0.8375 acc=0.526 | val_loss=0.8270 acc=0.522
+[EPOCH 27/80] train_loss=0.8389 acc=0.522 | val_loss=0.8286 acc=0.528
+[EPOCH 28/80] train_loss=0.8372 acc=0.523 | val_loss=0.8269 acc=0.530
+[EPOCH 29/80] train_loss=0.8347 acc=0.535 | val_loss=0.8268 acc=0.525
+[EPOCH 30/80] train_loss=0.8355 acc=0.523 | val_loss=0.8286 acc=0.529
+[EPOCH 31/80] train_loss=0.8344 acc=0.522 | val_loss=0.8271 acc=0.531
+[EPOCH 32/80] train_loss=0.8375 acc=0.532 | val_loss=0.8274 acc=0.530
+[EPOCH 33/80] train_loss=0.8347 acc=0.529 | val_loss=0.8268 acc=0.530
+[EPOCH 34/80] train_loss=0.8331 acc=0.525 | val_loss=0.8268 acc=0.522
+[EPOCH 35/80] train_loss=0.8330 acc=0.520 | val_loss=0.8288 acc=0.530
+[EPOCH 36/80] train_loss=0.8333 acc=0.524 | val_loss=0.8297 acc=0.523
+[EPOCH 37/80] train_loss=0.8341 acc=0.528 | val_loss=0.8291 acc=0.529
+[EPOCH 38/80] train_loss=0.8328 acc=0.524 | val_loss=0.8264 acc=0.530
+[EPOCH 39/80] train_loss=0.8316 acc=0.530 | val_loss=0.8259 acc=0.527
+[EPOCH 40/80] train_loss=0.8323 acc=0.524 | val_loss=0.8267 acc=0.527
+[EPOCH 41/80] train_loss=0.8306 acc=0.525 | val_loss=0.8263 acc=0.530
+[EARLY STOP] no val acc improvement for 10 epochs.
+[BEST] val_acc=0.531
+[ONNX] wrote → /teamspace/studios/this_studio/agri-assist/models/cnn.onnx
+[WRITE] normalization → /teamspace/studios/this_studio/agri-assist/models/normalization.json
+[OK] ONNX outputs 6 classes (matches labels)
+[SANITY] top-3:
+  tomato|early_blight: 0.486
+  potato|early_blight: 0.481
+  tomato|late_blight: 0.008
+
+[DONE] Model ready:
+  - /teamspace/studios/this_studio/agri-assist/models/cnn.onnx
+  - /teamspace/studios/this_studio/agri-assist/models/normalization.json

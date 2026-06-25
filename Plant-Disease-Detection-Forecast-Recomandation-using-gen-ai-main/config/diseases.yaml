@@ -1,0 +1,57 @@
+overrides:
+  # Tomato
+  - crop: "tomato"
+    disease: "early_blight"
+    temp_min: 18
+    temp_max: 28
+    rh_min: 70
+    rh_max: 95
+    rain_hours_min: 1
+    rain_hours_max: 6
+
+  - crop: "tomato"
+    disease: "late_blight"
+    temp_min: 12
+    temp_max: 22
+    rh_min: 85
+    rh_max: 100
+    rain_hours_min: 4
+    rain_hours_max: 12
+
+  # Potato
+  - crop: "potato"
+    disease: "early_blight"
+    temp_min: 18
+    temp_max: 28
+    rh_min: 65
+    rh_max: 90
+    rain_hours_min: 0
+    rain_hours_max: 4
+
+  - crop: "potato"
+    disease: "late_blight"
+    temp_min: 10
+    temp_max: 20
+    rh_min: 85
+    rh_max: 100
+    rain_hours_min: 4
+    rain_hours_max: 12
+
+  # Rice
+  - crop: "rice"
+    disease: "blast"
+    temp_min: 20
+    temp_max: 28
+    rh_min: 80
+    rh_max: 100
+    rain_hours_min: 3
+    rain_hours_max: 10
+
+  - crop: "rice"
+    disease: "sheath_blight"
+    temp_min: 25
+    temp_max: 32
+    rh_min: 80
+    rh_max: 100
+    rain_hours_min: 2
+    rain_hours_max: 8

@@ -1,0 +1,2 @@
+timestamp,region,crop,season,diagnosis_label,confidence,top2,planting_window_score,disease_weather_risk,advice_hash,user_notes
+2025-10-16T20:29:33Z,Telangana,tomato,kharif,tomato|early_blight,0.72,"[[""tomato|early_blight"", 0.72], [""tomato|late_blight"", 0.21]]",0.5,0.886,demo_ae12bc34,Groq advice shown; cultural steps only.

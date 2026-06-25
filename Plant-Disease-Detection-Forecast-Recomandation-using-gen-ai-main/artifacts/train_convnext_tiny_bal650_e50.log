@@ -1,0 +1,41 @@
+[DEVICE] cuda
+[COUNTS]
+  tomato|early_blight: 650 images
+  tomato|late_blight: 650 images
+  potato|early_blight: 650 images
+  potato|late_blight: 650 images
+  rice|blast: 634 images
+  rice|sheath_blight: 632 images
+[DATA] train=3093  val=773  classes=6
+[WARMUP 1/4] train_loss=1.3052 acc=0.459 | val_loss=1.0459 acc=0.577
+[WARMUP 2/4] train_loss=1.0363 acc=0.569 | val_loss=0.9564 acc=0.600
+[WARMUP 3/4] train_loss=0.9809 acc=0.592 | val_loss=0.9261 acc=0.603
+[WARMUP 4/4] train_loss=0.9526 acc=0.607 | val_loss=0.9170 acc=0.616
+[EPOCH 1/50] train_loss=0.9015 acc=0.591 | val_loss=0.7366 acc=0.643
+[EPOCH 2/50] train_loss=0.7391 acc=0.645 | val_loss=0.7199 acc=0.648
+[EPOCH 3/50] train_loss=0.7505 acc=0.649 | val_loss=0.7245 acc=0.648
+[EPOCH 4/50] train_loss=0.7182 acc=0.664 | val_loss=0.7067 acc=0.644
+[EPOCH 5/50] train_loss=0.7193 acc=0.670 | val_loss=0.6973 acc=0.664
+[EPOCH 6/50] train_loss=0.6972 acc=0.684 | val_loss=0.6839 acc=0.655
+[EPOCH 7/50] train_loss=0.6993 acc=0.681 | val_loss=0.7081 acc=0.652
+[EPOCH 8/50] train_loss=0.7010 acc=0.688 | val_loss=0.7058 acc=0.642
+[EPOCH 9/50] train_loss=0.6764 acc=0.706 | val_loss=0.7158 acc=0.642
+[EPOCH 10/50] train_loss=0.6896 acc=0.693 | val_loss=0.7032 acc=0.651
+[EPOCH 11/50] train_loss=0.6819 acc=0.701 | val_loss=0.7010 acc=0.640
+[EPOCH 12/50] train_loss=0.6718 acc=0.726 | val_loss=0.7409 acc=0.647
+[EPOCH 13/50] train_loss=0.6613 acc=0.729 | val_loss=0.7447 acc=0.630
+[EPOCH 14/50] train_loss=0.6612 acc=0.730 | val_loss=0.7652 acc=0.625
+[EPOCH 15/50] train_loss=0.6423 acc=0.749 | val_loss=0.7077 acc=0.657
+[EARLY STOP] no val acc improvement for 10 epochs.
+[BEST] val_acc=0.664
+[ONNX] wrote → /teamspace/studios/this_studio/agri-assist/models/cnn.onnx
+[WRITE] normalization → /teamspace/studios/this_studio/agri-assist/models/normalization.json
+[OK] ONNX outputs 6 classes (matches labels)
+[SANITY] top-3:
+  tomato|early_blight: 0.511
+  potato|early_blight: 0.449
+  rice|sheath_blight: 0.011
+
+[DONE] Model ready:
+  - /teamspace/studios/this_studio/agri-assist/models/cnn.onnx
+  - /teamspace/studios/this_studio/agri-assist/models/normalization.json

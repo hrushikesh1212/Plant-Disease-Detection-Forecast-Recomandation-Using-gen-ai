@@ -1,0 +1,12 @@
+{
+  "region": "Telangana",
+  "crop": "tomato",
+  "season": "kharif",
+  "diagnosis_label": "tomato|early_blight",
+  "confidence": 0.72,
+  "top2": [["tomato|early_blight", 0.72], ["tomato|late_blight", 0.21]],
+  "planting_window_score": 0.50,
+  "disease_weather_risk": 0.886,
+  "advice_hash": "demo_ae12bc34",
+  "user_notes": "Groq advice shown; cultural steps only."
+}

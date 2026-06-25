@@ -1,0 +1,66 @@
+{
+  "sources": [
+    {
+      "slug": "alyeko/potato-tomato-dataset",
+      "root": ".kaggle_dl/potato-tomato-dataset",
+      "used": [
+        {
+          "label": "tomato|early_blight",
+          "matched": "idata/Image Dataset/test_data/test/tomato_early_307.JPG"
+        },
+        {
+          "label": "tomato|late_blight",
+          "matched": "idata/Image Dataset/test_data/test/tomato_late_171.JPG"
+        },
+        {
+          "label": "potato|early_blight",
+          "matched": "idata/Image Dataset/test_data/test/tomato_early_307.JPG"
+        },
+        {
+          "label": "potato|late_blight",
+          "matched": "idata/Image Dataset/test_data/test/tomato_late_171.JPG"
+        }
+      ]
+    },
+    {
+      "slug": "anshulm257/rice-disease-dataset",
+      "root": ".kaggle_dl/rice-disease-dataset",
+      "used": [
+        {
+          "label": "rice|blast",
+          "matched": "Rice_Leaf_AUG/Leaf Blast/aug_0_8392.jpg"
+        },
+        {
+          "label": "rice|sheath_blight",
+          "matched": "Rice_Leaf_AUG/Sheath Blight/IMG_20231014_172624.jpg"
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "label": "tomato|early_blight",
+      "sample": ".kaggle_dl/potato-tomato-dataset/idata/Image Dataset/test_data/test/tomato_early_307.JPG"
+    },
+    {
+      "label": "tomato|late_blight",
+      "sample": ".kaggle_dl/potato-tomato-dataset/idata/Image Dataset/test_data/test/tomato_late_171.JPG"
+    },
+    {
+      "label": "potato|early_blight",
+      "sample": ".kaggle_dl/potato-tomato-dataset/idata/Image Dataset/test_data/test/tomato_early_307.JPG"
+    },
+    {
+      "label": "potato|late_blight",
+      "sample": ".kaggle_dl/potato-tomato-dataset/idata/Image Dataset/test_data/test/tomato_late_171.JPG"
+    },
+    {
+      "label": "rice|blast",
+      "sample": ".kaggle_dl/rice-disease-dataset/Rice_Leaf_AUG/Leaf Blast/aug_0_8392.jpg"
+    },
+    {
+      "label": "rice|sheath_blight",
+      "sample": ".kaggle_dl/rice-disease-dataset/Rice_Leaf_AUG/Sheath Blight/IMG_20231014_172624.jpg"
+    }
+  ]
+}

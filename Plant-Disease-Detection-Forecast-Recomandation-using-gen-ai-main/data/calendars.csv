@@ -1,0 +1,4 @@
+region,crop,season,sow_start,sow_end,harvest_start,harvest_end,source_note
+Telangana,tomato,kharif,2025-06-15,2025-07-31,2025-10-15,2026-01-15,Demo window
+Telangana,potato,rabi,2025-11-01,2025-12-15,2026-02-15,2026-03-31,Demo window
+Andhra Pradesh,rice,kharif,2025-06-01,2025-07-15,2025-10-15,2026-01-05,Demo window

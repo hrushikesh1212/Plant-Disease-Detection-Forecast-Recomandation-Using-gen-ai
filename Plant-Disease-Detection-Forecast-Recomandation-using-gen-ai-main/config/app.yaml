@@ -1,0 +1,21 @@
+# config/app.yaml
+# App toggles (picked up by modules.core.config.get_settings)
+# config/paths.yaml
+onnx_file: models/cnn_convnext_tiny_bal650_e50.onnx
+normalization_json: models/normalization_convnext_tiny_bal650.json
+
+# Offline-first: if true, weather panel will only use cache (and show a banner)
+offline_mode: false
+
+# Weather cache TTL in minutes (12 hours)
+cache_ttl_minutes: 720
+
+# Optional default region name (must exist in data/regions.csv to auto-select)
+default_region: Telangana
+
+# UI language (reserved for future i18n)
+language: en
+
+# Confidence needed to use the model’s diagnosis (else fallback advice is shown)
+# Set to 0.50 for your current demo sample (0.507 >= 0.50).
+confidence_threshold: 0.50
